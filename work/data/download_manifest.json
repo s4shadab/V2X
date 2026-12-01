@@ -1,0 +1,152 @@
+[
+  {
+    "name": "InTAS_highway_2_randomPositionOffset.zip",
+    "bytes": 20894253,
+    "md5": "0b72ffd770351817deb18fa3ec630a61",
+    "url": "https://zenodo.org/api/records/19665762/files/InTAS_highway_2_randomPositionOffset.zip/content"
+  },
+  {
+    "name": "InTAS_highway_2_constantPositionOffset.zip",
+    "bytes": 20872394,
+    "md5": "4b8aa6b684a093de218256bae74c1a6e",
+    "url": "https://zenodo.org/api/records/19665762/files/InTAS_highway_2_constantPositionOffset.zip/content"
+  },
+  {
+    "name": "InTAS_highway_2_constantSpeedOffset.zip",
+    "bytes": 20859029,
+    "md5": "27a7d170fd937b65736d06054ba97bc4",
+    "url": "https://zenodo.org/api/records/19665762/files/InTAS_highway_2_constantSpeedOffset.zip/content"
+  },
+  {
+    "name": "InTAS_highway_2_dosAttack.zip",
+    "bytes": 21935080,
+    "md5": "e5bd113ee92944bd34b5ccf52764398d",
+    "url": "https://zenodo.org/api/records/19665762/files/InTAS_highway_2_dosAttack.zip/content"
+  },
+  {
+    "name": "InTAS_highway_2_dataReplay.zip",
+    "bytes": 19733975,
+    "md5": "9515b57c25dd34304642654dd22df66b",
+    "url": "https://zenodo.org/api/records/19665762/files/InTAS_highway_2_dataReplay.zip/content"
+  },
+  {
+    "name": "InTAS_highway_2_feignedBraking.zip",
+    "bytes": 20835110,
+    "md5": "bd748b4809707cdf5a2e8f5a98f4ece9",
+    "url": "https://zenodo.org/api/records/19665762/files/InTAS_highway_2_feignedBraking.zip/content"
+  },
+  {
+    "name": "InTAS_highway_2_randomSpeedOffset.zip",
+    "bytes": 20874226,
+    "md5": "092c7f5d150f613414de0b0797430968",
+    "url": "https://zenodo.org/api/records/19665762/files/InTAS_highway_2_randomSpeedOffset.zip/content"
+  },
+  {
+    "name": "InTAS_highway_2_timeDelayAttack.zip",
+    "bytes": 20840827,
+    "md5": "84f2002bc770b08be77a7457c2079d59",
+    "url": "https://zenodo.org/api/records/19665762/files/InTAS_highway_2_timeDelayAttack.zip/content"
+  },
+  {
+    "name": "InTAS_highway_2.zip",
+    "bytes": 19335264,
+    "md5": "d5fefb873c5e766b702bd036f18a326d",
+    "url": "https://zenodo.org/api/records/19665762/files/InTAS_highway_2.zip/content"
+  },
+  {
+    "name": "InTAS_highway_2_suddenStop.zip",
+    "bytes": 19494560,
+    "md5": "87721ff84aff3dbda1f2142d9f3d385e",
+    "url": "https://zenodo.org/api/records/19665762/files/InTAS_highway_2_suddenStop.zip/content"
+  },
+  {
+    "name": "InTAS_highway_2_accelerationMultiplication.zip",
+    "bytes": 20870025,
+    "md5": "e98ba9b27628b72637cb979a545415ca",
+    "url": "https://zenodo.org/api/records/19665762/files/InTAS_highway_2_accelerationMultiplication.zip/content"
+  },
+  {
+    "name": "InTAS_highway_2_positionMirroring.zip",
+    "bytes": 20852744,
+    "md5": "516c6c7e85f11a3535a1e618bdd62ad9",
+    "url": "https://zenodo.org/api/records/19665762/files/InTAS_highway_2_positionMirroring.zip/content"
+  },
+  {
+    "name": "InTAS_highway_2_reversedHeading.zip",
+    "bytes": 20845531,
+    "md5": "682604522c12256223739fcfd2ea819f",
+    "url": "https://zenodo.org/api/records/19665762/files/InTAS_highway_2_reversedHeading.zip/content"
+  },
+  {
+    "name": "InTAS_highway_2_suddenConstantSpeed.zip",
+    "bytes": 20735610,
+    "md5": "32351002170f4690460a9f585d7d6048",
+    "url": "https://zenodo.org/api/records/19665762/files/InTAS_highway_2_suddenConstantSpeed.zip/content"
+  },
+  {
+    "name": "InTAS_highway_2_Test_ground_truth.json",
+    "bytes": 9838094,
+    "md5": "2a75db944d3e8ed984b248bb19bb32e7",
+    "url": "https://zenodo.org/api/records/19665762/files/InTAS_highway_2_Test_ground_truth.json/content"
+  },
+  {
+    "name": "InTAS_highway_2_Train_groundTruth.json",
+    "bytes": 18381874,
+    "md5": "b3e1e0485919419dabbb196d68409f01",
+    "url": "https://zenodo.org/api/records/19665762/files/InTAS_highway_2_Train_groundTruth.json/content"
+  },
+  {
+    "name": "InTAS_highway_2_Validation_groundTruth.json",
+    "bytes": 6713056,
+    "md5": "8f266c094b380fd4341822d8c005ce61",
+    "url": "https://zenodo.org/api/records/19665762/files/InTAS_highway_2_Validation_groundTruth.json/content"
+  },
+  {
+    "name": "InTAS_highway_2_trafficCongestionSybil.zip",
+    "bytes": 36082689,
+    "md5": "8f936f49bed227c3a890d78c8fbe8134",
+    "url": "https://zenodo.org/api/records/19665762/files/InTAS_highway_2_trafficCongestionSybil.zip/content"
+  },
+  {
+    "name": "InTAS_highway_2_zeroSpeedReport.zip",
+    "bytes": 20638499,
+    "md5": "d94fa42be71f942befe61fae969bb21a",
+    "url": "https://zenodo.org/api/records/19665762/files/InTAS_highway_2_zeroSpeedReport.zip/content"
+  },
+  {
+    "name": "InTAS_urban_2.zip",
+    "bytes": 148110404,
+    "md5": "a8e55948b2f90c554a76ef619d852e43",
+    "url": "https://zenodo.org/api/records/19665762/files/InTAS_urban_2.zip/content"
+  },
+  {
+    "name": "InTAS_urban_2_constantPositionOffset.zip",
+    "bytes": 158320773,
+    "md5": "c4340ca0d1d4a517cff248bf015bcacd",
+    "url": "https://zenodo.org/api/records/19665762/files/InTAS_urban_2_constantPositionOffset.zip/content"
+  },
+  {
+    "name": "InTAS_urban_2_randomSpeedOffset.zip",
+    "bytes": 158492678,
+    "md5": "4b9b79c31199c5a48f0accad4ca269f2",
+    "url": "https://zenodo.org/api/records/19665762/files/InTAS_urban_2_randomSpeedOffset.zip/content"
+  },
+  {
+    "name": "InTAS_urban_2_Test_ground_truth.json",
+    "bytes": 59257124,
+    "md5": "c778636cb4722ccae09c5036b1af25aa",
+    "url": "https://zenodo.org/api/records/19665762/files/InTAS_urban_2_Test_ground_truth.json/content"
+  },
+  {
+    "name": "README.md",
+    "bytes": 5936,
+    "md5": "b2a121a1ab2f362283fb60fffaaf31e2",
+    "url": "https://zenodo.org/api/records/19665762/files/README.md/content"
+  },
+  {
+    "name": "LICENSE.txt",
+    "bytes": 18657,
+    "md5": "2ab724713fdaf49e4523c4503bfd068d",
+    "url": "https://zenodo.org/api/records/19665762/files/LICENSE.txt/content"
+  }
+]

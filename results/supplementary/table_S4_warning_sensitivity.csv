@@ -1,0 +1,10 @@
+Horizon (s),Distance (m),"Constant position offset, messages","Constant position offset, flagged (%)","Position mirroring, messages","Position mirroring, flagged (%)","Replay, messages","Replay, flagged (%)","Random position offset, messages","Random position offset, flagged (%)","Reversed heading, messages","Reversed heading, flagged (%)"
+3,2,50,0.00,159,1.26,460,6.74,73,95.89,216,94.44
+3,3,74,1.35,230,1.74,503,7.55,103,96.12,325,94.77
+3,5,157,1.27,310,2.58,584,7.53,162,96.30,485,94.64
+5,2,91,0.00,236,2.12,494,7.49,102,96.08,289,94.46
+5,3,139,0.72,340,2.06,551,8.53,146,94.52,435,94.02
+5,5,243,0.82,460,1.96,669,9.57,242,93.80,680,94.12
+7,2,134,1.49,295,2.71,540,9.26,131,96.18,331,93.35
+7,3,199,1.51,430,2.56,610,10.33,190,95.26,499,93.79
+7,5,317,0.63,566,2.30,747,10.98,293,93.52,786,93.89

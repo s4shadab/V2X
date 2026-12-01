@@ -1,0 +1,16 @@
+Scenario,Scorer,Threshold,Receiver blocks,Flagged blocks,Flagged blocks (%),Reports,Reports per flagged block,Flagged blocks with several senders (%),Reports per receiver-hour
+Highway,Physical residuals,Message,2510,145,5.78,150,1.03,3.45,21.5
+Highway,Physical residuals,Block (source),2510,17,0.68,17,1.00,0.00,2.4
+Highway,Isolation Forest,Message,2510,442,17.61,509,1.15,12.67,73.0
+Highway,Isolation Forest,Block (source),2510,17,0.68,18,1.06,5.88,2.6
+Highway,Supervised trees,Message,2510,366,14.58,414,1.13,12.02,59.4
+Highway,Supervised trees,Block (source),2510,20,0.80,20,1.00,0.00,2.9
+Urban,Physical residuals,Message,12711,1161,9.13,1236,1.06,6.12,35.0
+Urban,Physical residuals,Block (source),12711,131,1.03,137,1.05,4.58,3.9
+Urban,Physical residuals,Block (target),12711,76,0.60,76,1.00,0.00,2.2
+Urban,Isolation Forest,Message,12711,1321,10.39,1579,1.20,15.67,44.7
+Urban,Isolation Forest,Block (source),12711,60,0.47,60,1.00,0.00,1.7
+Urban,Isolation Forest,Block (target),12711,178,1.40,178,1.00,0.00,5.0
+Urban,Supervised trees,Message,12711,1591,12.52,1769,1.11,10.25,50.1
+Urban,Supervised trees,Block (source),12711,315,2.48,322,1.02,2.22,9.1
+Urban,Supervised trees,Block (target),12711,20,0.16,20,1.00,0.00,0.6
