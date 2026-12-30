@@ -1,5 +1,0 @@
-Block duration (s),Calibration blocks,Test blocks,Physical residuals (%),Isolation Forest (%),Supervised trees (%)
-1,7037,19007,1.06,1.26,0.90
-5,1570,4386,0.57,0.84,0.57
-10,873,2510,0.68,0.68,0.96
-30,394,1207,0.83,0.58,0.17
