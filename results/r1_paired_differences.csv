@@ -1,0 +1,4 @@
+pair,block_rate_difference,block_rate_difference_lo,block_rate_difference_hi
+SupervisedTrees - Physical,0.001195219123505976,-0.004044329964265266,0.006778919701852029
+SupervisedTrees - IsolationForest,0.001195219123505976,-0.0032223657117895414,0.006073429714065739
+Physical - IsolationForest,0.0,-0.0036655515994182958,0.0037894467392445745

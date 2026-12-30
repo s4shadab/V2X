@@ -1,0 +1,17 @@
+attack,generator,statements_added,malicious,traced,displaced,displaced_percent
+randomPositionOffset,published,0,8987,8987,5128,57.06
+randomPositionOffset,corrected,6,8987,8987,0,0.0
+randomSpeedOffset,published,0,8987,8987,5128,57.06
+randomSpeedOffset,corrected,6,8987,8987,0,0.0
+suddenStop,published,0,4163,4163,4121,98.99
+suddenStop,corrected,6,4163,4163,0,0.0
+dataReplay,published,0,8535,8535,8535,100.0
+dataReplay,corrected,6,8535,8535,0,0.0
+trafficCongestionSybil,published,0,46593,46593,26537,56.95
+trafficCongestionSybil,corrected,6,46593,46593,0,0.0
+constantPositionOffset,published,0,8987,8987,0,0.0
+constantPositionOffset,corrected,6,8987,8987,0,0.0
+constantSpeedOffset,published,0,8987,8987,0,0.0
+constantSpeedOffset,corrected,6,8987,8987,0,0.0
+timeDelayAttack,published,0,8987,8987,0,0.0
+timeDelayAttack,corrected,6,8987,8987,0,0.0

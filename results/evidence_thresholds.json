@@ -1,0 +1,56 @@
+{
+ "road": [
+  [
+   "road",
+   4.583145652254537
+  ]
+ ],
+ "road + direction": [
+  [
+   "road + direction",
+   4.760967084293254
+  ]
+ ],
+ "duplicate position": [
+  [
+   "duplicate position",
+   0.39353852674065665
+  ]
+ ],
+ "trees": [
+  [
+   "SupervisedTrees",
+   0.8865572936367148
+  ]
+ ],
+ "trees or road + direction": [
+  [
+   "SupervisedTrees",
+   0.9613663716357533
+  ],
+  [
+   "road + direction",
+   4.847638198093625
+  ]
+ ],
+ "trees or road + direction or duplicate": [
+  [
+   "SupervisedTrees",
+   0.9898589294893327
+  ],
+  [
+   "road + direction",
+   4.848975798666787
+  ],
+  [
+   "duplicate position",
+   2.2042982100379658
+  ]
+ ],
+ "trees with map feature": [
+  [
+   "tm",
+   0.8244385139989424
+  ]
+ ]
+}
