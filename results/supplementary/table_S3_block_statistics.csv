@@ -1,5 +1,0 @@
-Partition,Blocks,Messages,Median messages per block,99th percentile,Mean,"Physical residuals, source (%)","Physical residuals, target (%)","Isolation Forest, source (%)","Isolation Forest, target (%)","Supervised trees, source (%)","Supervised trees, target (%)"
-Highway validation,873,17977,19,61,20.6,0.80,0.34,0.80,1.72,0.57,0.00
-Highway test,2510,44259,13,73,17.6,0.68,0.40,0.68,1.95,0.80,0.04
-Urban validation,3338,114944,29,135,34.4,1.77,0.96,0.54,0.96,8.81,0.93
-Urban test,12711,406801,27,102,32.0,1.03,0.60,0.47,1.40,2.48,0.16

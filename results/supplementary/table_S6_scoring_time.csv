@@ -1,4 +1,0 @@
-Scorer,Feature rows,Batch scoring time (s),Microseconds per row
-Physical residuals,44259,0.0054,0.12
-Isolation Forest,44259,0.2907,6.57
-Supervised trees,44259,0.0327,0.74
